@@ -1,0 +1,32 @@
+# --- Secrets / Env ---
+.env
+infra/nginx/certs/
+
+# --- Dependencies ---
+node_modules/
+package-lock.json
+
+# --- Build outputs ---
+dist/
+*.tsbuildinfo
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Agent / AI ---
+.agent/
+
+# --- Logs ---
+*.log
+npm-debug.log*
+
+# --- Docker ---
+.docker/
